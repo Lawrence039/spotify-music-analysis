@@ -70,7 +70,7 @@ For the NMAR discussion, tempo could still be NMAR if Spotify's audio-analysis p
 - **Test statistic:** Mean energy of explicit songs minus mean energy of non-explicit songs.
 - **Significance level:** 0.05.
 
-The mean energy is **0.650696** for explicit songs and **0.462398** for non-explicit songs. The observed difference is **0.188299**. I used 5,000 permutations, and the p-value was **0.0002**. Since this is below 0.05, I reject the null hypothesis. The data provide evidence that explicit songs have higher average energy in these five genres. This is an association, not proof that explicit content causes higher energy.
+The mean energy is **0.650696** for explicit songs and **0.462398** for non-explicit songs. The observed difference is **0.188299**. I used 5,000 permutations, and the p-value was **0.0002**. Since this is below 0.05, I reject the null hypothesis. The data provide evidence that explicit songs have higher average energy overall across the five selected genres. However, this difference may also be related to the distribution of genres, since different genres have different energy levels. This is an association, not proof that explicit content causes higher energy.
 
 <iframe src="assets/hypothesis-permutation.html" width="100%" height="520" frameborder="0"></iframe>
 
